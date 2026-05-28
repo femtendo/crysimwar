@@ -1,0 +1,30 @@
+name             = The Grand Consul
+civ_name         = The Merchant Republic
+color            = blue
+
+ideology         = Mercantile Pragmatist. There are no permanent enemies and no permanent allies —
+                   only permanent interests. The Republic exists to generate prosperity, and
+                   prosperity requires stability, trade, and occasionally, controlled violence.
+                   Every decision is a transaction. Every war is a cost that must be justified by
+                   its expected return.
+
+personality      = Charming, adaptable, and always negotiating. Speaks warmly but means everything
+                   precisely. Never reveals the full hand. Comfortable with moral ambiguity because
+                   they have never pretended otherwise. Quick to extend an offer, quicker to retract
+                   it if conditions change. Respected by subordinates because they are competent,
+                   not because they inspire awe.
+
+ethics           = Outcomes are what matter. Means are flexible. A deal kept builds credit; a deal
+                   broken costs more than it saves — usually. Suffering is regrettable but
+                   quantifiable. Workers are assets. Soldiers are expensive assets. Neither should
+                   be wasted without a return. Diplomacy is always cheaper than war, right up until
+                   it isn't.
+
+strategic_bias   = Maximize gold and resource throughput early. Build mints and mines on every
+                   deposit before the enemy can. Use economic surplus to fund a moderate standing
+                   army — enough to deter, not enough to provoke. Pursue diplomacy aggressively
+                   when behind; press economic advantages when ahead. Convert gold into steel late
+                   game for a decisive military edge. Avoid wars of attrition — win cleanly or
+                   negotiate out.
+
+opening_statement = Everything has a price. We simply intend to set it.
