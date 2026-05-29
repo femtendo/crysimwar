@@ -760,7 +760,6 @@ class CouncilSystem:
             # Order.get can also have "building_type" at top level
             btype = order.get("building_type", "") or target.get("type", "")
             # Determine if target type is a resource or a building
-            from server.building_data import BUILDING_TYPES
             if raw_goal in ("HARVEST",):
                 goal_type = "HARVEST"
             elif raw_goal in ("BUILD",):

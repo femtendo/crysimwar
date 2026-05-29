@@ -1,4 +1,5 @@
-*.md
+/md/
+/md/*
 /.hermes/*
 /.hermes/
 /.pytest_cache/*
